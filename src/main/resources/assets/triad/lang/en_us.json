@@ -1,0 +1,13 @@
+{
+  "itemGroup.triad": "Example Mod Tab",
+  "block.triad.example_block": "Example Block",
+  "item.triad.example_item": "Example Item",
+
+  "triad.configuration.title": "TRIAD Configs",
+  "triad.configuration.section.triad.common.toml": "TRIAD Configs",
+  "triad.configuration.section.triad.common.toml.title": "TRIAD Configs",
+  "triad.configuration.items": "Item List",
+  "triad.configuration.logDirtBlock": "Log Dirt Block",
+  "triad.configuration.magicNumberIntroduction": "Magic Number Text",
+  "triad.configuration.magicNumber": "Magic Number"
+}
